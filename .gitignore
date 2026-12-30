@@ -1,0 +1,7 @@
+memoria_compartilhada/shm_chat
+monitor_backup/monitor_backup
+*.o
+*.exe
+*.out
+*.log
+.vscode/
